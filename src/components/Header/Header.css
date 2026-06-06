@@ -3,11 +3,12 @@
 }
 .cardcall{
     background-color: rgb(241, 235, 235);
-    height: 300px;
+    height: 250px;
     border-radius: 20px;
     width: 300px;
     padding: 10px 5px;
     margin: 5px 10px;
+
     
 }
 .profil{

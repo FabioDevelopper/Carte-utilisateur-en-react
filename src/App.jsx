@@ -1,5 +1,5 @@
 import './App.css'
-import Cardser from './Cardser'
+import {Cardser }from './Cardser'
 function App() {
   
   return (
