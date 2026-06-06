@@ -1,0 +1,26 @@
+*{
+    box-sizing: border-box;
+}
+.cardcall{
+    background-color: rgb(241, 235, 235);
+    height: 300px;
+    border-radius: 20px;
+    width: 300px;
+    padding: 10px 5px;
+    margin: 5px 10px;
+    
+}
+.profil{
+    background-color: rgb(243, 243, 243);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 10px;
+
+}
+.profil img{
+    height: 50px;
+    width: 50px;
+    border-radius: 100%;
+    background-color: red;
+}
